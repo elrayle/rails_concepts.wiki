@@ -1,5 +1,8 @@
 * Tools
-  * [[Debugging Tools]]
+  * Debugging Tools
+    * [[Logs]]
+    * [ByeBug](https://gist.github.com/elrayle/e88693f74d4f02803d54d75150e3bfad)
+    * [[Pry]]
   * [[Profiling Tools]]
   * [[RVM]]
   * [[RSpec Testing]]
