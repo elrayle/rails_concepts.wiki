@@ -2,6 +2,7 @@
   * [[Debugging Tools]]
   * [[Profiling Tools]]
   * [[RVM]]
+  * [[RSpec Testing]]
 * Ruby Language Basics
   * Language Basics (v3.0)
     * Primitive Types (e.g. Integers, Floats, Strings, Booleans, Constants, Symbols)
