@@ -10,7 +10,9 @@
       * Conditionals (e.g. if, unless, case)
       * Loops (e.g. while, until, loop, repeast, when)
     * Iterators (e.g. each, upto, downto, for, times, step)
-  * Advanced Concepts ([Ruby Blocks, Procs, and Lambdas](https://github.com/elrayle/how_to/wiki/Ruby-Blocks-Procs-and-Lambdas))
+  * Advanced Concepts 
+    * [Ruby Blocks, Procs, and Lambdas](https://github.com/elrayle/how_to/wiki/Ruby-Blocks-Procs-and-Lambdas)
+    * [[Prepend Class and Instance Methods]]
 
     
 
