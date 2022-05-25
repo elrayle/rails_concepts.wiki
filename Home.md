@@ -18,7 +18,7 @@
     * [[Ruby Blocks, Procs, and Lambdas]]
 * Rails
   * Basics
-    * Route::resource
+    * [[Route::resource]]
   * Advanced Concepts
     * [[Prepend Class and Instance Methods]]
     * [[Request and Response objects]]
