@@ -6,7 +6,7 @@
   * [[Profiling Tools]]
   * [[RVM]]
   * [[RSpec Testing]]
-* Ruby Language Basics
+* Ruby
   * Language Basics (v3.0)
     * Primitive Types (e.g. Integers, Floats, Strings, Booleans, Constants, Symbols)
     * Data Structures (e.g. [Arrays](https://ruby-doc.org/core-3.0.0/Array.html), [Hashes](https://ruby-doc.org/core-3.0.0/Hash.html), [Ranges](https://ruby-doc.org/core-3.0.0/Range.html))
@@ -16,6 +16,10 @@
     * Iterators (e.g. each, upto, downto, for, times, step)
   * Advanced Concepts 
     * [[Ruby Blocks, Procs, and Lambdas]]
+* Rails
+  * Basics
+    * Route::resource
+  * Advanced Concepts
     * [[Prepend Class and Instance Methods]]
     * [[Request and Response objects]]
 
