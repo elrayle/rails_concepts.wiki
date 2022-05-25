@@ -17,6 +17,7 @@
   * Advanced Concepts 
     * [[Ruby Blocks, Procs, and Lambdas]]
     * [[Prepend Class and Instance Methods]]
+    * [[Request and Response objects]]
 
     
 
