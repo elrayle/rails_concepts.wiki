@@ -18,6 +18,7 @@
     * Iterators (e.g. each, upto, downto, for, times, step) _NOTE: See method definitions on Primitives and Data structures._
   * Advanced Concepts 
     * [[Ruby Blocks, Procs, and Lambdas]]
+    * [[load vs. require vs. include]]
 * Rails
   * Basics
     * [[rails - command line]]
