@@ -61,6 +61,13 @@ gem "hyrax", :github => 'samvera/hyrax', :tag => '4e9fbd3bade894d20ebf6717003312
 '~> 2.2', '>= 2.2.1' # all versions from 2.2.1 thru 3.0 (not inclusive)
 ```
 
+## Creating a gem
+
+```
+bundle gem ld4l-foaf-rdf
+```
+
+
 ## Releasing an engine/gem
 
 Execute the following in the terminal command line at the root of the engine/gem repo.
