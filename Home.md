@@ -19,7 +19,9 @@
 * Rails
   * Basics
     * [[rails - command line]]
-    * [[Finding Records in Rails Models]]
+    * Active Record
+      * [[CRUD Basics]]
+      * [[Finding Records in Rails Models]]
     * [[rake db]] (create, drop, reset, migrate, seed, etc.)
     * [[Route::resource]]
     * [[Common ENV variables]]
