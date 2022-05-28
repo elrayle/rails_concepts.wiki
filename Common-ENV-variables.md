@@ -8,4 +8,6 @@ puts ENV['RUBYPATH'] # When used with the -S switch on the command line, the pat
 
 puts ENV['RUBYLIB']  # The list of paths here will be added to the list of paths Ruby uses to search for libraries included 
                      # in the program with the require method. The paths in RUBYLIB will be searched before other directories. 
+
+puts $LOAD_PATH      # list directories that are searched on LOAD_PATH configured in /config/environment.rb
 ```
