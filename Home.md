@@ -8,6 +8,7 @@
   * [[RSpec Testing]]
 * Ruby
   * [Ruby Core Documentation](https://ruby-doc.org/core-3.1.2/) (v3.1)
+  * [Ruby Tutorials](https://www.tutorialspoint.com/ruby/ruby_overview.htm) (TutorialsPoint)
   * Language Basics (v3.0)
     * Primitive Types (e.g. [Integers](https://ruby-doc.org/core-3.0.0/Integer.html), [Floats](https://ruby-doc.org/core-3.0.0/Float.html), [Strings](https://ruby-doc.org/core-3.0.0/String.html), [Symbols](https://ruby-doc.org/core-3.0.0/Symbol.html), Booleans [True](https://ruby-doc.org/core-3.0.0/TrueClass.html) | [False](https://ruby-doc.org/core-3.0.0/FalseClass.html), Constants)
     * Data Structures (e.g. [Arrays](https://ruby-doc.org/core-3.0.0/Array.html), [Hashes](https://ruby-doc.org/core-3.0.0/Hash.html), [Ranges](https://ruby-doc.org/core-3.0.0/Range.html))
