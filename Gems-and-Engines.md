@@ -75,6 +75,10 @@ bundle gem _MY_GEM_
 
 _NOTE: This is specific to creating an engine._
 
+**Reference:**
+* [Getting Started with Engines](http://guides.rubyonrails.org/engines.html) (guides doc)
+* [Build your own commerce Engine](https://www.youtube.com/watch?v=QJ8IRlRcFhI) (youtube)
+
 ```
 rails plugin new _MY_ENGINE_ --full --mountable
 ```
