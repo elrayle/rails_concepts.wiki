@@ -1,6 +1,13 @@
+### Running ruby file on command line
+
+Execute in terminal window.
+```
+ruby ruby_file.rb
+```
+
 ### Starting up an interactive test environment
 
-irb and rails console are both used as an interactive test environment.
+irb and rails console are both used as an interactive test environment.  Each command is executed in the terminal window.  `exit` is used to leave each.
 
 To test ruby basics:
 ```
