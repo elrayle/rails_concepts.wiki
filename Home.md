@@ -1,11 +1,20 @@
 ## Tools
-* Debugging Tools
-  * [[Logs]]
-  * [ByeBug](https://gist.github.com/elrayle/e88693f74d4f02803d54d75150e3bfad)
-  * [[Pry]]
+### Debugging Tools
+* [ByeBug](https://gist.github.com/elrayle/e88693f74d4f02803d54d75150e3bfad)
+* [[Logs]]
+* [[Pry]]
+
+### Languages/Specifications
+* [JSON](https://www.json.org/json-en.html) ([online linter](https://jsonlint.com/), [json api spec](https://jsonapi.org/format/))
+* [RegEx](https://rubular.com/)
+* [YAML](https://docs.ansible.com/ansible/YAMLSyntax.html) ([online linter](http://www.yamllint.com/))
+* [Yardoc tags](https://rubydoc.info/gems/yard/file/docs/Tags.md#List_of_Available_Tags) ([cheatsheet](https://gist.github.com/phansch/db18a595d2f5f1ef16646af72fe1fb0e))
+
+### More Tools
 * [[Profiling Tools]]
-* [[RVM]]
 * [[RSpec Testing]]
+* [Rubocop](https://docs.rubocop.org/rubocop/1.29/index.html) (style guide) -- [Cops](https://docs.rubocop.org/rubocop/1.29/cops.html)
+* [[RVM]] (dependency management)
 * [[command line vs. irb vs. rails console]]
 
 ## Ruby
