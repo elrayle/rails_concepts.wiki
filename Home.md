@@ -6,7 +6,7 @@
   * [[Profiling Tools]]
   * [[RVM]]
   * [[RSpec Testing]]
-  * [[irb vs. rails console]]
+  * [[command line vs. irb vs. rails console]]
 * Ruby
   * [Ruby Core Documentation](https://ruby-doc.org/core-3.1.2/) (v3.1)
   * [Ruby Tutorials](https://www.tutorialspoint.com/ruby/ruby_overview.htm) (TutorialsPoint)
