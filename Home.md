@@ -18,6 +18,7 @@
     * [[Ruby Blocks, Procs, and Lambdas]]
 * Rails
   * Basics
+    * [[Finding Records in Rails Models]]
     * [[Route::resource]]
     * [[Common ENV variables]]
   * Advanced Concepts
