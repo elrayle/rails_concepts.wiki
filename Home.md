@@ -15,7 +15,7 @@
     * Data Structures (e.g. [Arrays](https://ruby-doc.org/core-3.0.0/Array.html), [Hashes](https://ruby-doc.org/core-3.0.0/Hash.html), [Ranges](https://ruby-doc.org/core-3.0.0/Range.html))
     * [Control Expressions](https://ruby-doc.org/core-3.0.0/doc/syntax/control_expressions_rdoc.html)
       * Conditionals (e.g. if, unless, case)
-      * Loops (e.g. while, until, loop, repeast, when)
+      * Loops (e.g. while, until, loop, repeat, when)
     * Iterators (e.g. each, upto, downto, for, times, step) _NOTE: See method definitions on Primitives and Data structures._
   * Advanced Concepts 
     * [[Ruby Blocks, Procs, and Lambdas]]
