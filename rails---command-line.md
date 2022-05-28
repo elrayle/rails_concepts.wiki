@@ -1,3 +1,5 @@
+[Rails Guide](http://guides.rubyonrails.org/command_line.html)
+
 ```
 rails new -h
 
