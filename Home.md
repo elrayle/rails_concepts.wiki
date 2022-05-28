@@ -44,6 +44,7 @@
 ### Advanced Concepts
 * [[Prepend Class and Instance Methods]]
 * [[Request and Response objects]]
+* [[Gems and Engines]]
 
     
 
