@@ -19,6 +19,7 @@
 * Rails
   * Basics
     * [[Route::resource]]
+    * [[Common ENV variables]]
   * Advanced Concepts
     * [[Prepend Class and Instance Methods]]
     * [[Request and Response objects]]
