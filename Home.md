@@ -19,6 +19,7 @@
 * Rails
   * Basics
     * [[Finding Records in Rails Models]]
+    * [[rake db]] (create, drop, reset, migrate, seed, etc.)
     * [[Route::resource]]
     * [[Common ENV variables]]
   * Advanced Concepts
