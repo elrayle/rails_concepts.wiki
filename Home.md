@@ -8,12 +8,12 @@
   * [[RSpec Testing]]
 * Ruby
   * Language Basics (v3.0)
-    * Primitive Types (e.g. Integers, Floats, Strings, Booleans, Constants, Symbols)
+    * Primitive Types (e.g. [Integers](https://ruby-doc.org/core-3.0.0/Integer.html), [Floats](https://ruby-doc.org/core-3.0.0/Float.html), [Strings](https://ruby-doc.org/core-3.0.0/String.html), [Symbols](https://ruby-doc.org/core-3.0.0/Symbol.html), Booleans [True](https://ruby-doc.org/core-3.0.0/TrueClass.html) | [False](https://ruby-doc.org/core-3.0.0/FalseClass.html), Constants)
     * Data Structures (e.g. [Arrays](https://ruby-doc.org/core-3.0.0/Array.html), [Hashes](https://ruby-doc.org/core-3.0.0/Hash.html), [Ranges](https://ruby-doc.org/core-3.0.0/Range.html))
     * [Control Expressions](https://ruby-doc.org/core-3.0.0/doc/syntax/control_expressions_rdoc.html)
       * Conditionals (e.g. if, unless, case)
       * Loops (e.g. while, until, loop, repeast, when)
-    * Iterators (e.g. each, upto, downto, for, times, step)
+    * Iterators (e.g. each, upto, downto, for, times, step) (See method definitions on Primitives and Data structures.)
   * Advanced Concepts 
     * [[Ruby Blocks, Procs, and Lambdas]]
 * Rails
