@@ -18,6 +18,7 @@
     * [[Ruby Blocks, Procs, and Lambdas]]
 * Rails
   * Basics
+    * [[rails - command line]]
     * [[Finding Records in Rails Models]]
     * [[rake db]] (create, drop, reset, migrate, seed, etc.)
     * [[Route::resource]]
