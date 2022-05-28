@@ -61,10 +61,22 @@ gem "hyrax", :github => 'samvera/hyrax', :tag => '4e9fbd3bade894d20ebf6717003312
 '~> 2.2', '>= 2.2.1' # all versions from 2.2.1 thru 3.0 (not inclusive)
 ```
 
-## Creating a gem
+## Creating a gem/engine
+
+### Creating a gem
+
+_NOTE: This is specific to creating a gem._
 
 ```
-bundle gem ld4l-foaf-rdf
+bundle gem _MY_GEM_
+```
+
+### Creating an engine
+
+_NOTE: This is specific to creating an engine._
+
+```
+rails plugin new _MY_ENGINE_ --full --mountable
 ```
 
 
@@ -79,4 +91,14 @@ gem push hyrax-2.2.1.gem   # pushes the gem to rubygems.org
 
 _NOTE: The version for the gem/engine is identified by `spec.version` in `*.gemspec` file._
 
+
+## Using an engine
+
+If the engine has UI components, which they typically do, you will need to mount the engine to have access to its routes.
+
+Edit `config/routes.rb` and add:
+```
+#  mount _ENGINE_NAME_::Engine => "/path_for_engine"
+mount Qa::Engine => "/authorities"
+```
 
