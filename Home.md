@@ -36,8 +36,8 @@
   * **retry** - jump to start of iteration and use **first value**
 * Directories and Files
   * [[File IO]]
-  * [[Directory/File CRUD]]
-  * [[Directory/File Information]]
+  * [[Directory and File CRUD]]
+  * [[Directory and File Information]]
 
 ### Advanced Concepts 
 * [[Ruby Blocks, Procs, and Lambdas]]
