@@ -1,28 +1,3 @@
-## Directories
-
-### Location
-
-| method | example | result |
-| --- | --- | --- |
-| pwd | Dir.pwd | "/Users/Jim" |
-| chdir | Dir.chdir("Workspace") | 0 if exists; otherwise raises exception |
-
-### Create, Rename, Delete
-
-| method | example | result | comment |
-| --- | --- | --- | --- |
-| mkdir | Dir.mkdir("new_dir") | 0 if success | creates subdir in current directory |
-| delete | Dir.delete("empty_dir" ) | 0 if success | removes empty subdir from current directory |
-| delete | Dir.delete("non_empty_dir") | ERROR | error occurs when directory is not empty |
-
-### Listing files
-
-| method | example | result | comment |
-| --- | --- | --- | --- |
-| entries | Dir.entries(".") | [".", "..", "my_file.txt", "my_subdir"] | array of directories and files in current directory |
-| foreach | Dir.foreach(".") { |e| do_something } | _output of do_something_ | used to iterate over the results of entries |
-
-
 ## Files
 
 **References:**
@@ -105,39 +80,6 @@ Flushing contents to disk:
 myfile.flush      # flush buffers from Ruby to OS
 myfile.fsync      # flush buffers from Ruby to OS and from OS to physical file
 myfile.close      # flush buffers from Ruby to OS and from OS to physical file and close file
-```
-
-### Rename, Delete, and Copy Files
-
-#### Renaming
-
-```
-File.rename('old_name.txt','new_name.txt')
- 
-require 'fileutils'
-FileUtils.move('old_name.txt','new_name.txt')
-FileUtils.mv('old_name.txt','new_name.txt')
-```
-
-#### Deleting
-
-```
-File.delete('file_to_delete.txt')
-File.unlink('file_to_delete.txt')   # same as delete
- 
-require 'fileutils'
-FileUtils.remove('file_to_delete.txt')
-FileUtils.rm('file_to_delete.txt')
-```
-
-#### Copying
-
-```
-# Not available from File class
- 
-require 'fileutils'
-FileUtils.copy('existing_file.txt','copy_of_file.txt')
-FileUtils.cp('existing_file.txt','copy_of_file.txt')
 ```
 
 ### Changing Position with File Pointer
