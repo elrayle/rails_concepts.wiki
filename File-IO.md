@@ -29,6 +29,20 @@
 * [File documentation](https://ruby-doc.org/core-3.0.0/File.html) (v3.0)
 * [understanding-ruby-and-os-i-o-buffering](http://stackoverflow.com/questions/6701103/understanding-ruby-and-os-i-o-buffering) (stackoverflow)
 
+### Opening/Closing Files
+
+#### Modes for creating/opening files
+
+| mode | affect | comments |
+| --- | --- | --- |
+| r | read from the start | file must exist
+| w | write from the start | if file exists, will be wiped clean before writing
+| a | append/write from end | starts writing at the end of the file
+| r+ | read and write | does NOT wipe clean if file exists
+| w+ | read and write | if file exists, will be wiped clean before reading and writing
+| a+ | read and write | by default, appends writes to end
+
+
 ### Reading
 
 ```
