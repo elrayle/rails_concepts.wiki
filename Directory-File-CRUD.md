@@ -1,8 +1,9 @@
-## Directory CRUD
-
 **References:**
 * [FileUtils](https://docs.ruby-lang.org/en/master/FileUtils.html)
 * [Dir](https://ruby-doc.org/core-3.0.0/Dir.html)
+* [File](https://ruby-doc.org/core-3.0.0/File.html)
+
+## Directory CRUD
 
 ### Create
 
@@ -40,6 +41,32 @@ Dir.delete("non_empty_dir")          # SystemCallError - raises error when direc
 ```
 
 
-
 ## File CRUD
+
+### Create
+
+```
+File.open('new_file.txt', 'w')
+FileUtils.cp('existing_file.txt','copy_of_file.txt')
+```
+
+### Read
+
+See [[File IO]]
+
+### Update
+
+```
+File.rename('old_name.txt','new_name.txt')
+FileUtils.mv('old_name.txt','new_name.txt')
+```
+
+See also [[File IO]]
+
+### Delete
+
+```
+File.delete('file_to_delete.txt')
+FileUtils.rm('file_to_delete.txt')
+```
 
