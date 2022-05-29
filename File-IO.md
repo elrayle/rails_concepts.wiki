@@ -162,6 +162,8 @@ myfile.close
 
 #### Setting position
 
+**WARNING: Do not set pos beyond the end of the file. It will insert a bunch of nil characters in the file if you write beyond the end of the file.**
+
 ```
 # contents of testfile.txt before open
 Ruby
