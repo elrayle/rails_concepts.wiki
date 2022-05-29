@@ -106,7 +106,7 @@ FileUtils.remove('file_to_delete.txt')
 FileUtils.rm('file_to_delete.txt')
 ```
 
-### Copying
+#### Copying
 
 ```
 # Not available from File class
