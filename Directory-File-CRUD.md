@@ -29,8 +29,15 @@ FileUtils.pwd                        # /the/current/directory
 
 ```
 FileUtils.mv("old_dir", "new_dir")   # 0 - renames old_dir to have name new_dir
+
 Dir.cd("subdir")                     # 0 - changes current directory to subdir under the current directory before the cmd
 FileUtils.cd("subdir")               # 0 - changes current directory to subdir under the current directory before the cmd
+
+FileUtils.chmod("o+r", "subdir")     # ["subdir"] - adds read access for other users 
+
+FileUtils.chown("new_user", "new_group", "subdir")   # updates the user and group owners of subdir
+FileUtils.chown("new_user", nil, "subdir")           # updates only the user owner of subdir
+FileUtils.chown(nil, "new_group", "subdir")          # updates only the group owner of subdir
 ```
 
 ### Delete
@@ -57,8 +64,14 @@ See [[File IO]]
 ### Update
 
 ```
-File.rename('old_name.txt','new_name.txt')
-FileUtils.mv('old_name.txt','new_name.txt')
+File.rename('old_name.txt','new_name.txt')   # 0 - renames file old_name.txt to new_name.txt
+FileUtils.mv('old_name.txt','new_name.txt')  # 0 - renames file old_name.txt to new_name.txt
+
+FileUtils.chmod("u+x", "my_file.exe")                     # ["my_file.exe"] - adds execute access for user
+
+FileUtils.chown("new_user", "new_group", "my_file.txt")   # updates the user and group owners of my_file.txt
+FileUtils.chown("new_user", nil, "my_file.txt")           # updates only the user owner of my_file.txt
+FileUtils.chown(nil, "new_group", "my_file.txt")          # updates only the group owner of my_file.txt
 ```
 
 See also [[File IO]]
