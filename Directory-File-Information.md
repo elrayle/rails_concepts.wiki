@@ -63,3 +63,25 @@ fil.stat.executable?                 # true if fil is executable by current user
 fil.mtime                            # 2022-03-18 08:02:10.845532009 -0400 - last time modified
 fil.atime                            # 2022-03-25 12:44:40.183479177 -0400 - last time accessed
 ```
+
+## Paths
+
+```
+>> File.expand_path(".")
+=> "/Users/Joe"                      # full path of current directory
+
+>> File.dirname(__FILE__)
+=> "."                               # current directory
+
+>> File.join('each','directory','on','the','path')
+=> "each/directory/on/the/path"      # relative
+ 
+>> File.join(' ','each','directory','on','the','path')
+=> "/each/directory/on/the/path"     # absolute starts with ' '
+ 
+>> File.join(File.dirname(__FILE__), '..', "Exercise\ Files")
+=> "./../Exercise Files"     # GOOD ESCAPE -- get space in file name by escaping a space with \
+ 
+>> File.join(File.dirname(__FILE__), '..', 'Exercise\ Files')
+=> "./../Exercise\\ Files"   # BAD ESCAPE -- escaping requires double quotes
+```
