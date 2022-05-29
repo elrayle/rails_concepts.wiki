@@ -25,7 +25,63 @@
 
 ## Files
 
+**References:**
+* [File documentation](https://ruby-doc.org/core-3.0.0/File.html) (v3.0)
+* [understanding-ruby-and-os-i-o-buffering](http://stackoverflow.com/questions/6701103/understanding-ruby-and-os-i-o-buffering) (stackoverflow)
 
+### Reading
+
+```
+# contents of testfile.txt before open
+Ruby
+programming is fun
+ 
+myfile = File.open('testfile.txt','r')
+myfile.gets         # returns "Ruby\n"              -- without chomp, trailing \n remains
+myfile.gets.chomp   # returns "programming is fun"  -- chomp removes trailing \n
+myfile.gets.chomp   # ERROR gets at end of file returns nil and chomp can't operate on nil
+myfile.close
+ 
+myfile = File.open('testfile.txt','r')
+myfile.read(2)      # returns "Ru" because it only reads 2 characters
+myfile.read(6)      # returns "by\npro" because reads next 6 characters including \n of each line
+myfile.close
+ 
+# process all lines in loop
+File.open('testfile.txt','r') do |file|
+  while line = file.gets
+    puts "** " + line.chomp.reverse + " **"
+  end
+end
+ 
+# if you know you want to read every line,
+# each_line will be easier
+File.open('file1.txt', 'r') do |file|
+  file.each_line {|line| puts line.upcase }
+end
+```
+
+### Writing
+
+```
+myfile = File.new('testfile.txt','w');  # will wipe clean if it already exists
+myfile.puts "Ruby"             # puts adds \n at end    returns nil
+myfile.print "programming"     # print does not add \n  returns nil
+myfile.write " is "            # write does not add \n  returns # of chars written
+myfile << "fun"                # same as write          returns file object
+myfile.close                   # output to file happens at close
+ 
+# contents of testfile.txt after close
+Ruby
+programming is fun
+```
+
+Flushing contents to disk:
+```
+myfile.flush      # flush buffers from Ruby to OS
+myfile.fsync      # flush buffers from Ruby to OS and from OS to physical file
+myfile.close      # flush buffers from Ruby to OS and from OS to physical file and close file
+```
 
 ## Interactive IO
 
