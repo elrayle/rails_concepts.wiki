@@ -1,3 +1,6 @@
+**References:**
+* [File](https://ruby-doc.org/core-3.0.0/File.html)
+
 ## Directory info
 
 ```
