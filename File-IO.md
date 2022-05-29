@@ -83,6 +83,40 @@ myfile.fsync      # flush buffers from Ruby to OS and from OS to physical file
 myfile.close      # flush buffers from Ruby to OS and from OS to physical file and close file
 ```
 
+### Rename, Delete, and Copy Files
+
+#### Renaming
+
+```
+File.rename('old_name.txt','new_name.txt')
+ 
+require 'fileutils'
+FileUtils.move('old_name.txt','new_name.txt')
+FileUtils.mv('old_name.txt','new_name.txt')
+```
+
+#### Deleting
+
+```
+File.delete('file_to_delete.txt')
+File.unlink('file_to_delete.txt')   # same as delete
+ 
+require 'fileutils'
+FileUtils.remove('file_to_delete.txt')
+FileUtils.rm('file_to_delete.txt')
+```
+
+### Copying
+
+```
+# Not available from File class
+ 
+require 'fileutils'
+FileUtils.copy('existing_file.txt','copy_of_file.txt')
+FileUtils.cp('existing_file.txt','copy_of_file.txt')
+```
+
+
 ## Interactive IO
 
 ### Input
