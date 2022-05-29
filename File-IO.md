@@ -140,6 +140,65 @@ FileUtils.copy('existing_file.txt','copy_of_file.txt')
 FileUtils.cp('existing_file.txt','copy_of_file.txt')
 ```
 
+### Changing Position with File Pointer
+
+#### Getting current position
+
+```
+# contents of testfile.txt before open
+Ruby
+programming is fun
+ 
+myfile = File.open('testfile.txt','r')
+myfile.pos          # returns 0
+myfile.read(2)      # returns "Ru" because it only reads 2 characters
+myfile.pos          # returns 2
+myfile.read(6)      # returns "by\npro" because reads next 6 characters including \n of each line
+myfile.pos          # returns 8
+myfile.gets.chomp   # returns "gramming is fun"
+myfile.pos          # returns 23
+myfile.close
+```
+
+#### Setting position
+
+```
+# contents of testfile.txt before open
+Ruby
+programming is fun
+ 
+myfile = File.open('testfile.txt','r')
+myfile.pos          # returns 0
+myfile.read(8)      # returns "Ruby\npro" because it reads first 8 characters
+myfile.pos          # returns 8
+myfile.pos -= 3     # returns 5 because the pointer backed up 3 characters
+myfile.read(7)      # returns "program" because reads next 7 characters including \n of each line
+myfile.pos          # returns 13
+myfile.pos += 5     # returns 18 because the pointer jumps ahead 5 characters
+myfile.gets.chomp   # returns "is fun"
+myfile.pos          # returns 23
+myfile.pos = 0      # returns 0 and pointer is back at start of file
+myfile.close
+```
+
+#### Rewind to beginning
+
+```
+# contents of testfile.txt before open
+Ruby
+programming is fun
+ 
+myfile = File.open('testfile.txt','r')
+myfile.read(2)      # returns "Ru" because it only reads 2 characters
+myfile.read(6)      # returns "by\npro" because reads next 6 characters including \n of each line
+myfile.gets.chomp   # returns "gramming is fun"
+myfile.pos          # returns 23
+ 
+myfile.rewind
+myfile.pos          # returns 0
+ 
+myfile.close
+```
 
 ## Interactive IO
 
