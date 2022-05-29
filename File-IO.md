@@ -42,6 +42,16 @@
 | w+ | read and write | if file exists, will be wiped clean before reading and writing
 | a+ | read and write | by default, appends writes to end
 
+#### Open/Close example
+
+```
+myfile = File.new('testfile.txt','w');  # created as soon as this command is executed
+myfile.close
+ 
+File.open('testfile.txt','r') do |file|
+  # read data from the file
+end
+```
 
 ### Reading
 
