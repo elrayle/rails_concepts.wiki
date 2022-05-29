@@ -34,7 +34,10 @@
   * **next** - jump to start of iteration and use the **next value**
   * **redo** - jump to start of iteration and use the **same value**
   * **retry** - jump to start of iteration and use **first value**
-* [[File IO]]
+* Directories and Files
+  * [[File IO]]
+  * [[Directory/File CRUD]]
+  * [[Directory/File Information]]
 
 ### Advanced Concepts 
 * [[Ruby Blocks, Procs, and Lambdas]]
