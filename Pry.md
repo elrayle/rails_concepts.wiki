@@ -140,10 +140,13 @@ gem pry-byebug
 
 To be able to use debugging shortcuts with pry-byebug, you need to add .pryrc at your user root and put the following code in that file. (reference)
 ```
+require "pry"
+require "pry-byebug"
 if defined?(PryByebug)
   Pry.commands.alias_command 'c', 'continue'
   Pry.commands.alias_command 's', 'step'
   Pry.commands.alias_command 'n', 'next'
   Pry.commands.alias_command 'f', 'finish'
 end
+binding.pry
 ```
